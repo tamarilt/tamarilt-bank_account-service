@@ -1,0 +1,17 @@
+package tamarilt.accountservice.dto.request;
+
+import jakarta.validation.constraints.NotBlank;
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+public class UpdateStatusRequestDto {
+
+    @NotBlank(message = "Статус не может быть пустым")
+    private String status;
+}
